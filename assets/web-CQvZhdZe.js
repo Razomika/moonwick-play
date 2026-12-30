@@ -1,0 +1,1 @@
+import{r as e}from"./index-CvmU5AR1.js";var t=class extends e{async show(e){}async hide(e){}};export{t as SplashScreenWeb};
